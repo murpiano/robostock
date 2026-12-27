@@ -1,6 +1,28 @@
-# Robostock
+# RoboStock
 
-Платформа управления складом с симуляцией роботов.
+Платформа управления складом с симуляцией роботов. Учебный командный проект проектной группы ulbi TV.
+
+Это портфолио-форк [командного репозитория](https://github.com/shanaeva/robostock). Я участвую в разработке как frontend-разработчик и беру задачи на backend. Ниже – мой вклад, принятый в основной проект.
+
+## Мой вклад
+
+| Задача | Что реализовал | Принятый PR |
+|---|---|---|
+| Backend авторизации | Регистрация с подтверждением email, вход, восстановление пароля, обновление и отзыв сессий, выход со всех устройств. HttpOnly cookies, CSRF-защита, ограничение частоты запросов и отправка писем. | [#7](https://github.com/shanaeva/robostock/pull/7) |
+| Frontend авторизации | Страницы входа, регистрации, подтверждения email и восстановления пароля. Проверка полей, интеграция с API, состояние пользователя, проверка доступа и перенаправления. | [#8](https://github.com/shanaeva/robostock/pull/8) |
+| Профиль и настройки – frontend и backend | Личный кабинет, изменение имени и пароля, смена email с подтверждением нового адреса. Формы, API и изменения модели пользователя. | [#16](https://github.com/shanaeva/robostock/pull/16) |
+
+Также участвую в ревью кода команды и работаю с макетами в Penpot. Сейчас занимаюсь лендингом; эта работа ещё не вошла в основной проект.
+
+## Технологии в моих задачах
+
+- Frontend: TypeScript, React, Next.js, TanStack Query, Zustand, React Hook Form.
+- Backend: NestJS, Prisma, PostgreSQL, JWT, Nodemailer.
+- Командная работа: Git, pull requests, code review, Penpot.
+
+## О проекте и запуске
+
+Ниже сохранены инструкции команды. Авторство платформы принадлежит команде; перечисленные выше PR показывают мою часть работы.
 
 ## Требования
 
@@ -78,7 +100,7 @@ pnpm format:check
 
 ## Документация
 
-- [`backend/README.md`](backend/README.md) — бэкенд, тесты, технологии
-- [`frontend/README.md`](frontend/README.md) — фронтенд, архитектура FSD
-- [`docs/API.md`](docs/API.md) — контракт API
-- [`CONTRIBUTING.md`](CONTRIBUTING.md) — правила работы с репозиторием
+- [`backend/README.md`](backend/README.md) – бэкенд, тесты, технологии
+- [`frontend/README.md`](frontend/README.md) – фронтенд, архитектура FSD
+- [`docs/API.md`](docs/API.md) – контракт API
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) – правила работы с репозиторием
